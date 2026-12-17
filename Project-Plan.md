@@ -1,5 +1,3 @@
-# Project Plan
-
 **Heisenberg Vault** · Behavioral Biometrics and E-Signature Enabled Smart Password Vault  
 Çankaya University · CENG 407/408 · First implementation and results · 9 November – 28 December 2026
 
